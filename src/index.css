@@ -1,0 +1,312 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Ensure dark mode applies to the entire page */
+html.dark {
+  color-scheme: dark;
+}
+
+html.dark body {
+  background-color: #0B0F14 !important;
+  color: #E6EEF6 !important;
+}
+
+/* Dark mode for main app container */
+.dark #root {
+  background-color: #0B0F14 !important;
+  color: #E6EEF6 !important;
+}
+
+/* Ensure all containers inherit dark mode */
+.dark {
+  border-color: #263140;
+}
+
+/* Dark mode for common elements */
+.dark .bg-white {
+  background-color: #0F1720 !important;
+}
+
+.dark .bg-gray-50 {
+  background-color: #0B0F14 !important;
+}
+
+.dark .bg-gray-100 {
+  background-color: #0F1720 !important;
+}
+
+.dark .bg-gray-200 {
+  background-color: #131722 !important;
+}
+
+.dark .bg-gray-300 {
+  background-color: #263140 !important;
+}
+
+/* Text colors for dark mode */
+.dark .text-black {
+  color: #E6EEF6 !important;
+}
+
+.dark .text-gray-900 {
+  color: #E6EEF6 !important;
+}
+
+.dark .text-gray-800 {
+  color: #E6EEF6 !important;
+}
+
+.dark .text-gray-700 {
+  color: #E6EEF6 !important;
+}
+
+.dark .text-gray-600 {
+  color: #A9B3C6 !important;
+}
+
+.dark .text-gray-500 {
+  color: #A9B3C6 !important;
+}
+
+.dark .text-gray-400 {
+  color: #A9B3C6 !important;
+}
+
+.dark .text-gray-300 {
+  color: #A9B3C6 !important;
+}
+
+.dark .text-white {
+  color: #E6EEF6 !important;
+}
+
+/* Ensure all text is visible */
+
+.dark h1, .dark h2, .dark h3, .dark h4, .dark h5, .dark h6 {
+  color: #E6EEF6 !important;
+}
+
+.dark p {
+  color: #E6EEF6 !important;
+}
+
+.dark span {
+  color: inherit !important;
+}
+
+.dark div {
+  color: inherit;
+}
+
+.dark .border-gray-200 {
+  border-color: #263140 !important;
+}
+
+.dark .border-gray-300 {
+  border-color: #263140 !important;
+}
+
+/* Dark mode for gradients */
+.dark .bg-gradient-to-br {
+  background: linear-gradient(to bottom right, #0F1720, #0B0F14) !important;
+}
+
+.dark .bg-gradient-to-r {
+  background: linear-gradient(to right, #7C5CFF, #5F44FF) !important;
+}
+
+/* Custom dark theme colors */
+:root.dark {
+  --background: #0B0F14;
+  --surface: #0F1720;
+  --elevated-surface: #131722;
+  --border: #263140;
+  --text-primary: #E6EEF6;
+  --text-muted: #A9B3C6;
+  --primary: #7C5CFF;
+  --primary-hover: #5F44FF;
+  --accent: #FFB86B;
+  --success: #4ADE80;
+  --danger: #FF6B6B;
+  --code-bg: #071018;
+  --focus: rgba(124,92,255,0.28);
+}
+
+/* Fix hidden text and blocked elements in dark mode */
+.dark .opacity-70 {
+  color: #A9B3C6 !important;
+}
+
+.dark .opacity-60 {
+  color: #A9B3C6 !important;
+}
+
+.dark .opacity-50 {
+  color: #A9B3C6 !important;
+}
+
+/* Fix button text visibility */
+.dark button {
+  color: inherit;
+}
+
+.dark .btn-primary {
+  background-color: #7C5CFF !important;
+  color: #ffffff !important;
+}
+
+.dark .btn-secondary {
+  background-color: #0F1720 !important;
+  color: #E6EEF6 !important;
+  border-color: #263140 !important;
+}
+
+/* Fix card and container text */
+.dark .card {
+  background-color: #0F1720 !important;
+  color: #E6EEF6 !important;
+  border-color: #263140 !important;
+}
+
+/* Fix form elements */
+.dark input {
+  background-color: #0F1720 !important;
+  color: #E6EEF6 !important;
+  border-color: #263140 !important;
+}
+
+.dark textarea {
+  background-color: #0F1720 !important;
+  color: #E6EEF6 !important;
+  border-color: #263140 !important;
+}
+
+.dark select {
+  background-color: #0F1720 !important;
+  color: #E6EEF6 !important;
+  border-color: #263140 !important;
+}
+
+/* Fix placeholder text */
+.dark input::placeholder {
+  color: #A9B3C6 !important;
+}
+
+.dark textarea::placeholder {
+  color: #A9B3C6 !important;
+}
+
+/* Fix links */
+.dark a {
+  color: #7C5CFF !important;
+}
+
+.dark a:hover {
+  color: #5F44FF !important;
+}
+
+/* Fix NextUI component visibility */
+.dark [data-slot="base"] {
+  background-color: #0F1720 !important;
+  color: #E6EEF6 !important;
+}
+
+.dark [data-slot="content"] {
+  background-color: #0F1720 !important;
+  color: #E6EEF6 !important;
+}
+
+.dark .nextui-navbar {
+  background-color: #0F1720 !important;
+  border-color: #263140 !important;
+}
+
+.dark .nextui-button {
+  color: inherit !important;
+}
+
+.dark .nextui-dropdown-menu {
+  background-color: #0F1720 !important;
+  border-color: #263140 !important;
+}
+
+.dark .nextui-dropdown-item {
+  color: #E6EEF6 !important;
+}
+
+.dark .nextui-dropdown-item:hover {
+  background-color: #131722 !important;
+}
+
+/* Fix any remaining invisible text */
+.dark .text-foreground {
+  color: #E6EEF6 !important;
+}
+
+.dark .text-default {
+  color: #E6EEF6 !important;
+}
+
+.dark .text-content1 {
+  color: #E6EEF6 !important;
+}
+
+.dark .text-content2 {
+  color: #A9B3C6 !important;
+}
+
+.dark .text-content3 {
+  color: #A9B3C6 !important;
+}
+
+.dark .text-content4 {
+  color: #A9B3C6 !important;
+}
+
+/* Light theme colors */
+:root {
+  --background: #ffffff;
+  --surface: #f9fafc;
+  --text-primary: #1a1a1a;
+  --text-muted: #555;
+  --primary: #3B82F6;
+  --secondary: #EC4899;
+  --accent: #F59E0B;
+  --success: #22C55E;
+  --danger: #EF4444;
+  --border: #e5e7eb;
+  --code-bg: #f4f6f8;
+  --shadow: 0 6px 18px rgba(0,0,0,0.06);
+  --focus: rgba(59,130,246,0.3);
+}
+
+.btn-primary {
+  @apply bg-blue-600 hover:bg-blue-700 text-white font-medium py-2 px-4 rounded-lg transition-colors duration-200;
+}
+
+.btn-secondary {
+  @apply bg-gray-200 hover:bg-gray-300 text-gray-800 font-medium py-2 px-4 rounded-lg transition-colors duration-200;
+}
+
+.card {
+  @apply bg-white rounded-xl shadow-lg border border-gray-200 p-6;
+}
+
+.glass-card {
+  @apply bg-white/10 backdrop-blur-md rounded-xl border border-white/20 shadow-xl;
+}

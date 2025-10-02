@@ -1,0 +1,117 @@
+{
+  "common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "save": "Save",
+    "edit": "Edit",
+    "delete": "Delete",
+    "search": "Search",
+    "filter": "Filter",
+    "close": "Close",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "submit": "Submit",
+    "reset": "Reset",
+    "signedInAs": "Signed in as"
+  },
+  "navigation": {
+    "home": "Home",
+    "dashboard": "Dashboard",
+    "events": "Events",
+    "profile": "Profile",
+    "settings": "Settings",
+    "logout": "Logout",
+    "login": "Login",
+    "signup": "Sign Up"
+  },
+  "auth": {
+    "welcomeBack": "Welcome back",
+    "createAccount": "Create your account",
+    "email": "Email",
+    "password": "Password",
+    "confirmPassword": "Confirm Password",
+    "fullName": "Full Name",
+    "role": "Role",
+    "signIn": "Sign In",
+    "signUp": "Sign Up",
+    "signInWithGoogle": "Sign in with Google",
+    "forgotPassword": "Forgot Password?",
+    "alreadyHaveAccount": "Already have an account?",
+    "dontHaveAccount": "Don't have an account?",
+    "selectRole": "Select your role",
+    "organizer": "Event Organizer",
+    "attendee": "Attendee",
+    "vendor": "Vendor",
+    "sponsor": "Sponsor"
+  },
+  "landing": {
+    "hero": {
+      "title": "Revolutionize Your Event Management",
+      "subtitle": "SyncSphere brings together organizers, attendees, vendors, and sponsors in one powerful platform",
+      "getStarted": "Get Started",
+      "learnMore": "Learn More"
+    },
+    "features": {
+      "title": "Why Choose SyncSphere?",
+      "realTime": {
+        "title": "Real-Time Updates",
+        "description": "Stay connected with live notifications and instant updates"
+      },
+      "gamification": {
+        "title": "Gamification",
+        "description": "Engage attendees with points, badges, and achievements"
+      },
+      "aiAssistant": {
+        "title": "AI Assistant",
+        "description": "Get instant help with our intelligent chatbot"
+      },
+      "emergency": {
+        "title": "Emergency Alerts",
+        "description": "Comprehensive safety system for all events"
+      }
+    }
+  },
+  "dashboard": {
+    "welcome": "Welcome back, {{name}}!",
+    "overview": "Overview",
+    "statistics": "Statistics",
+    "recentActivity": "Recent Activity",
+    "quickActions": "Quick Actions"
+  },
+  "gamification": {
+    "points": "Points",
+    "level": "Level",
+    "badges": "Badges",
+    "achievements": "Achievements",
+    "leaderboard": "Leaderboard",
+    "earnedPoints": "You earned {{points}} points!",
+    "levelUp": "Level Up! You're now level {{level}}",
+    "badgeUnlocked": "Badge Unlocked: {{badge}}"
+  },
+  "emergency": {
+    "sosAlert": "SOS Alert",
+    "emergencyType": "Emergency Type",
+    "priority": "Priority",
+    "location": "Location",
+    "description": "Description",
+    "sendAlert": "Send Alert",
+    "medical": "Medical",
+    "security": "Security",
+    "technical": "Technical",
+    "other": "Other",
+    "critical": "Critical",
+    "high": "High",
+    "medium": "Medium",
+    "low": "Low"
+  },
+  "chatbot": {
+    "placeholder": "Ask me anything about the event...",
+    "greeting": "Hello! How can I help you today?",
+    "minimize": "Minimize chat",
+    "expand": "Expand chat"
+  }
+}

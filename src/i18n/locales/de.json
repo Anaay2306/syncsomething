@@ -1,0 +1,116 @@
+{
+  "common": {
+    "loading": "Laden...",
+    "error": "Fehler",
+    "success": "Erfolg",
+    "cancel": "Abbrechen",
+    "confirm": "Bestätigen",
+    "save": "Speichern",
+    "edit": "Bearbeiten",
+    "delete": "Löschen",
+    "search": "Suchen",
+    "filter": "Filtern",
+    "close": "Schließen",
+    "back": "Zurück",
+    "next": "Weiter",
+    "previous": "Vorherige",
+    "submit": "Senden",
+    "reset": "Zurücksetzen"
+  },
+  "navigation": {
+    "home": "Startseite",
+    "dashboard": "Dashboard",
+    "events": "Veranstaltungen",
+    "profile": "Profil",
+    "settings": "Einstellungen",
+    "logout": "Abmelden",
+    "login": "Anmelden",
+    "signup": "Registrieren"
+  },
+  "auth": {
+    "welcomeBack": "Willkommen zurück",
+    "createAccount": "Konto erstellen",
+    "email": "E-Mail",
+    "password": "Passwort",
+    "confirmPassword": "Passwort bestätigen",
+    "fullName": "Vollständiger Name",
+    "role": "Rolle",
+    "signIn": "Anmelden",
+    "signUp": "Registrieren",
+    "signInWithGoogle": "Mit Google anmelden",
+    "forgotPassword": "Passwort vergessen?",
+    "alreadyHaveAccount": "Haben Sie bereits ein Konto?",
+    "dontHaveAccount": "Haben Sie noch kein Konto?",
+    "selectRole": "Wählen Sie Ihre Rolle",
+    "organizer": "Veranstaltungsorganisator",
+    "attendee": "Teilnehmer",
+    "vendor": "Anbieter",
+    "sponsor": "Sponsor"
+  },
+  "landing": {
+    "hero": {
+      "title": "Revolutionieren Sie Ihr Veranstaltungsmanagement",
+      "subtitle": "SyncSphere bringt Organisatoren, Teilnehmer, Anbieter und Sponsoren auf einer leistungsstarken Plattform zusammen",
+      "getStarted": "Loslegen",
+      "learnMore": "Mehr erfahren"
+    },
+    "features": {
+      "title": "Warum SyncSphere wählen?",
+      "realTime": {
+        "title": "Echtzeit-Updates",
+        "description": "Bleiben Sie mit Live-Benachrichtigungen und sofortigen Updates verbunden"
+      },
+      "gamification": {
+        "title": "Gamification",
+        "description": "Begeistern Sie Teilnehmer mit Punkten, Abzeichen und Erfolgen"
+      },
+      "aiAssistant": {
+        "title": "KI-Assistent",
+        "description": "Erhalten Sie sofortige Hilfe mit unserem intelligenten Chatbot"
+      },
+      "emergency": {
+        "title": "Notfallwarnungen",
+        "description": "Umfassendes Sicherheitssystem für alle Veranstaltungen"
+      }
+    }
+  },
+  "dashboard": {
+    "welcome": "Willkommen zurück, {{name}}!",
+    "overview": "Übersicht",
+    "statistics": "Statistiken",
+    "recentActivity": "Letzte Aktivität",
+    "quickActions": "Schnellaktionen"
+  },
+  "gamification": {
+    "points": "Punkte",
+    "level": "Level",
+    "badges": "Abzeichen",
+    "achievements": "Erfolge",
+    "leaderboard": "Bestenliste",
+    "earnedPoints": "Sie haben {{points}} Punkte verdient!",
+    "levelUp": "Level Up! Sie sind jetzt Level {{level}}",
+    "badgeUnlocked": "Abzeichen freigeschaltet: {{badge}}"
+  },
+  "emergency": {
+    "sosAlert": "SOS-Alarm",
+    "emergencyType": "Notfalltyp",
+    "priority": "Priorität",
+    "location": "Standort",
+    "description": "Beschreibung",
+    "sendAlert": "Alarm senden",
+    "medical": "Medizinisch",
+    "security": "Sicherheit",
+    "technical": "Technisch",
+    "other": "Andere",
+    "critical": "Kritisch",
+    "high": "Hoch",
+    "medium": "Mittel",
+    "low": "Niedrig"
+  },
+  "chatbot": {
+    "placeholder": "Fragen Sie mich alles über die Veranstaltung...",
+    "greeting": "Hallo! Wie kann ich Ihnen heute helfen?",
+    "minimize": "Chat minimieren",
+    "expand": "Chat erweitern"
+  }
+}
